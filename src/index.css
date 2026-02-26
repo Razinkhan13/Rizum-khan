@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #eebd2b;
+  --color-background-dark: #1a160d;
+  --color-card-dark: #221d10;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background-dark text-slate-100 font-sans;
+  }
+}
+
+.active-nav {
+  background-color: rgba(238, 189, 43, 0.15);
+  border-left: 4px solid #eebd2b;
+}
